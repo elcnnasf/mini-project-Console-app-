@@ -1,0 +1,28 @@
+C:\Users\hp\Desktop\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).exe
+C:\Users\hp\Desktop\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).deps.json
+C:\Users\hp\Desktop\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).runtimeconfig.json
+C:\Users\hp\Desktop\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).pdb
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).AssemblyInfo.cs
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\refint\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).pdb
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).genruntimeconfig.cache
+C:\Users\hp\Desktop\Console-App-(Mini project)\obj\Debug\net8.0\ref\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).exe
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).deps.json
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).runtimeconfig.json
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\bin\Debug\net8.0\Console-App-(Mini project).pdb
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).AssemblyInfo.cs
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\refint\Console-App-(Mini project).dll
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).pdb
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\Console-App-(Mini project).genruntimeconfig.cache
+C:\Users\hp\Desktop\Projects\mini project\Console-App-(Mini project)\obj\Debug\net8.0\ref\Console-App-(Mini project).dll

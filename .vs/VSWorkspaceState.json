@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Console-App-(Mini project)",
+    "\\Domain",
+    "\\Repository",
+    "\\Repository\\Exceptions",
+    "\\Repository\\Repositories",
+    "\\Repository\\Repositories\\Interface",
+    "\\Service",
+    "\\Service\\Services",
+    "\\Service\\Services\\Interfaces"
+  ],
+  "SelectedNode": "\\Domain\\Common\\BaseEntity.cs",
+  "PreviewInSolutionExplorer": false
+}
